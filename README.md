@@ -11,7 +11,7 @@
   ╚═════╝ ╚══════╝╚═╝  ╚═══╝╚══════╝
 ```
 
-### `Benedikt Pankratz` · Full-Stack Developer · Junior Cybersecurity Consultant · Open Source
+### `Benedikt Pankratz` · Cybersecurity Consultant · Full-Stack Developer · Open Source
 
 [![Website](https://img.shields.io/badge/benedikt--pkr.info-00e84a?style=flat-square&logo=safari&logoColor=000)](https://benedikt-pkr.info)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benedikt-pankratz-a6694b360/)
@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/c311bbd0-bb39-4474-9bac-1c8690fd4121
 
 ```ts
 const bene = {
-  role:      ["Full-Stack Developer", "Junior Cybersecurity Consultant", "Open Source Enthusiast"],
+  role:      ["Cybersecurity Consultant", "Full-Stack Developer", "Open Source Enthusiast"],
   location:  "Bavaria, Germany 🇩🇪",
   website:   "https://benedikt-pkr.info",
   certs:     ["eWPTX", "eCIR"],
