@@ -89,7 +89,7 @@ Advanced web application pentesting: authentication, injection, API and server-s
 <tr>
 <td width="50%">
 
-<h3><a href="https://bene-guard-showcase.vercel.app">bene-guard</a> &nbsp; <a href="https://open-vsx.org/extension/beneking102/bene-guard"><img src="https://img.shields.io/open-vsx/v/beneking102/bene-guard?label=Open%20VSX&color=00e84a&style=flat-square" alt="Open VSX" /></a></h3>
+<h3><a href="https://bene-guard.benedikt-pkr.info">bene-guard</a> &nbsp; <a href="https://open-vsx.org/extension/beneking102/bene-guard"><img src="https://img.shields.io/open-vsx/v/beneking102/bene-guard?label=Open%20VSX&color=00e84a&style=flat-square" alt="Open VSX" /></a></h3>
 
 VS Code extension that acts as a real-time security assistant. Scans npm dependencies for CVEs via the OSV API, lints security headers across Next.js / Vercel / Netlify / Helmet configs, generates STRIDE threat models from your codebase, and grades your project A+ through F, all inside the editor.
 
@@ -126,11 +126,11 @@ Security-themed React component library for dashboards, scanners, and threat vis
 <tr>
 <td width="50%">
 
-### [`bene-npm-scanner`](https://github.com/Beneking102/bene-npm-scanner)
+### [`bene-npm-scanner`](https://npm-scanner.benedikt-pkr.info)
 
 Professional NPM dependency CVE scanner. Paste your `package.json` and get a full vulnerability report powered by OSV.dev. No login, no data stored, no tracking.
 
-`Next.js` · `TypeScript` · `OSV.dev` · `BUSL-1.1`
+`React` · `TypeScript` · `OSV.dev` · `BUSL-1.1`
 
 </td>
 <td width="50%">
@@ -166,7 +166,7 @@ Three unique browser games in a Turborepo monorepo DRIFT (physics puzzle), GHOST
 <tr>
 <td colspan="2">
 
-### [`bene-design-fonts`](https://bene-design-font-preview.vercel.app)
+### [`bene-design-fonts`](https://fonts.benedikt-pkr.info)
 
 Two custom typefaces built from scratch. BeneHack (angular, condensed, cyber) and BeneComic (jittered, rounded, fun). Includes a Tailwind plugin, React BurstText component with animate-on-scroll, and WOFF/TTF distribution via private GitHub Package.
 
