@@ -32,6 +32,7 @@ const bene = {
   role:      ["Full-Stack Developer", "Junior Cybersecurity Consultant", "Open Source Enthusiast"],
   location:  "Bavaria, Germany 🇩🇪",
   website:   "https://benedikt-pkr.info",
+  certs:     ["eWPTX", "eCIR"],
   building:  ["bene-guard", "Benedictum", "bene-npm-scanner", "ChromaForge", "DesignTool Hub", "bene-anti-boredom-space"],
   interests: ["Web Security", "Color Theory", "Game Dev", "AI/ML", "UX/UI", "Web Performance"],
 };
@@ -48,6 +49,37 @@ const bene = {
 [![benedikt-pkr.info](https://img.shields.io/badge/benedikt--pkr.info-→_Visit_Portfolio-00e84a?style=for-the-badge&logo=safari&logoColor=000)](https://benedikt-pkr.info)
 
 </div>
+
+---
+
+## 🏅 Certifications
+
+<table>
+<tr>
+<td width="50%">
+
+### [`eCIR`](https://certs.ine.com/8125c636-0ca7-4f8b-9b3a-0b9651d60869)
+
+**Certified Incident Responder** · INE Security
+
+Detecting, investigating and responding to security incidents: threat detection, SIEM operations and PCAP analysis.
+
+[![Verify eCIR](https://img.shields.io/badge/Verify-December_2026-00e84a?style=flat-square)](https://certs.ine.com/8125c636-0ca7-4f8b-9b3a-0b9651d60869)
+
+</td>
+<td width="50%">
+
+### [`eWPTX`](https://certs.ine.com/c09ebb94-6558-4509-9976-5171e14e09bc)
+
+**Web Application Penetration Tester eXtreme** · INE Security
+
+Advanced web application pentesting: authentication, injection, API and server-side attacks, filter evasion and WAF bypass.
+
+[![Verify eWPTX](https://img.shields.io/badge/Verify-September_2026-00e84a?style=flat-square)](https://certs.ine.com/c09ebb94-6558-4509-9976-5171e14e09bc)
+
+</td>
+</tr>
+</table>
 
 ---
 
