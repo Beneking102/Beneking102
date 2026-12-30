@@ -1,15 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00e84a&height=120&section=header" />
+<a href="https://benedikt-pkr.info/#Showreel"><img src="assets/showreel.webp" width="100%" alt="Moving preview of my showreel. A click opens the film with sound on my website." /></a>
 
-```
-  ██████╗ ███████╗███╗   ██╗███████╗
-  ██╔══██╗██╔════╝████╗  ██║██╔════╝
-  ██████╔╝█████╗  ██╔██╗ ██║█████╗
-  ██╔══██╗██╔══╝  ██║╚██╗██║██╔══╝
-  ██████╔╝███████╗██║ ╚████║███████╗
-  ╚═════╝ ╚══════╝╚═╝  ╚═══╝╚══════╝
-```
+**[▶ Watch the showreel with sound](https://benedikt-pkr.info/#Showreel)** · 58 seconds
+
+<br />
 
 ### `Benedikt Pankratz` · Cybersecurity Consultant · Full-Stack Developer · Open Source
 
@@ -18,12 +13,6 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=beneking102&label=profile+views&color=00e84a&style=flat-square)](https://github.com/Beneking102)
 
 </div>
-
----
-
-## 🎬 Showreel
-
-https://github.com/user-attachments/assets/c311bbd0-bb39-4474-9bac-1c8690fd4121
 
 ---
 
@@ -37,6 +26,30 @@ const bene = {
   interests: ["Web Security", "Color Theory", "Game Dev", "AI/ML", "UX/UI", "Web Performance"],
 };
 ```
+
+---
+
+## 🎬 Scenes from the showreel
+
+The numbers in the film come from real runs of the tools. A click opens the tool.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://npm-scanner.benedikt-pkr.info"><img src="assets/scenes/npm-scanner.webp" width="100%" alt="Scene from the showreel: npm-scanner" /></a><br /><b><a href="https://npm-scanner.benedikt-pkr.info">npm-scanner</a></b><br /><sub>Finds known vulnerabilities in your dependencies</sub></td>
+<td width="33%" valign="top"><a href="https://pkgsnitch.benedikt-pkr.info"><img src="assets/scenes/pkgsnitch.webp" width="100%" alt="Scene from the showreel: pkgsnitch" /></a><br /><b><a href="https://pkgsnitch.benedikt-pkr.info">pkgsnitch</a></b><br /><sub>Shows what an update does that the old version did not</sub></td>
+<td width="33%" valign="top"><a href="https://version-checker.benedikt-pkr.info"><img src="assets/scenes/version-checker.webp" width="100%" alt="Scene from the showreel: version-checker" /></a><br /><b><a href="https://version-checker.benedikt-pkr.info">version-checker</a></b><br /><sub>Tells you which version is safe to use</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://bene-guard.benedikt-pkr.info"><img src="assets/scenes/bene-guard.webp" width="100%" alt="Scene from the showreel: bene-guard" /></a><br /><b><a href="https://bene-guard.benedikt-pkr.info">bene-guard</a></b><br /><sub>Checks your code in the editor and gives it a grade</sub></td>
+<td width="33%" valign="top"><a href="https://winsystemaudit.benedikt-pkr.info"><img src="assets/scenes/winsystemaudit.webp" width="100%" alt="Scene from the showreel: WinSystemAudit" /></a><br /><b><a href="https://winsystemaudit.benedikt-pkr.info">WinSystemAudit</a></b><br /><sub>Tidies up Windows, but asks before every change</sub></td>
+<td width="33%" valign="top"><a href="https://os.benedikt-pkr.info"><img src="assets/scenes/beneos.webp" width="100%" alt="Scene from the showreel: BeneOS" /></a><br /><b><a href="https://os.benedikt-pkr.info">BeneOS</a></b><br /><sub>An operating system in your browser</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/Beneking102/benedictum"><img src="assets/scenes/benedictum.webp" width="100%" alt="Scene from the showreel: Benedictum" /></a><br /><b><a href="https://github.com/Beneking102/benedictum">Benedictum</a></b><br /><sub>A programming language in Latin</sub></td>
+<td width="33%" valign="top"><a href="https://fonts.benedikt-pkr.info"><img src="assets/scenes/fonts.webp" width="100%" alt="Scene from the showreel: BeneHack and BeneComic" /></a><br /><b><a href="https://fonts.benedikt-pkr.info">BeneHack and BeneComic</a></b><br /><sub>Two fonts of my own</sub></td>
+<td width="33%" valign="top"><a href="https://designtool.dev"><img src="assets/scenes/toolhub.webp" width="100%" alt="Scene from the showreel: ToolHub" /></a><br /><b><a href="https://designtool.dev">ToolHub</a></b><br /><sub>1,299 tools for design, code and security, sorted</sub></td>
+</tr>
+</table>
 
 ---
 
