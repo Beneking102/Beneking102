@@ -45,9 +45,14 @@ The numbers in the film come from real runs of the tools. A click opens the tool
 <td width="33%" valign="top"><a href="https://os.benedikt-pkr.info"><img src="assets/scenes/beneos.webp" width="100%" alt="Scene from the showreel: BeneOS" /></a><br /><b><a href="https://os.benedikt-pkr.info">BeneOS</a></b><br /><sub>An operating system in your browser</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/Beneking102/benedictum"><img src="assets/scenes/benedictum.webp" width="100%" alt="Scene from the showreel: Benedictum" /></a><br /><b><a href="https://github.com/Beneking102/benedictum">Benedictum</a></b><br /><sub>A programming language in Latin</sub></td>
+<td width="33%" valign="top"><a href="https://benedictum.benedikt-pkr.info"><img src="assets/scenes/benedictum.webp" width="100%" alt="Scene from the showreel: Benedictum" /></a><br /><b><a href="https://benedictum.benedikt-pkr.info">Benedictum</a></b><br /><sub>A programming language in Latin, playable in the browser</sub></td>
 <td width="33%" valign="top"><a href="https://fonts.benedikt-pkr.info"><img src="assets/scenes/fonts.webp" width="100%" alt="Scene from the showreel: BeneHack and BeneComic" /></a><br /><b><a href="https://fonts.benedikt-pkr.info">BeneHack and BeneComic</a></b><br /><sub>Two fonts of my own</sub></td>
 <td width="33%" valign="top"><a href="https://designtool.dev"><img src="assets/scenes/toolhub.webp" width="100%" alt="Scene from the showreel: ToolHub" /></a><br /><b><a href="https://designtool.dev">ToolHub</a></b><br /><sub>1,299 tools for design, code and security, sorted</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://bene-sec.benedikt-pkr.info"><img src="assets/scenes/bene-sec.webp" width="100%" alt="Scene from the showreel: bene-sec" /></a><br /><b><a href="https://bene-sec.benedikt-pkr.info">bene-sec</a></b><br /><sub>A small security operations center in your browser</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/Beneking102/bene-proggen-maps"><img src="assets/scenes/procgen-maps.webp" width="100%" alt="Scene from the showreel: Procgen Maps" /></a><br /><b><a href="https://github.com/Beneking102/bene-proggen-maps">Procgen Maps</a></b><br /><sub>Builds whole cities in Blender</sub></td>
+<td width="33%" valign="top"><a href="https://benedikt-pkr.info/#Showreel"><img src="assets/scenes/wall.webp" width="100%" alt="Scene from the showreel: It’s fine." /></a><br /><b><a href="https://benedikt-pkr.info/#Showreel">It’s fine.</a></b><br /><sub>The whole film with sound</sub></td>
 </tr>
 </table>
 
@@ -111,7 +116,7 @@ VS Code extension that acts as a real-time security assistant. Scans npm depende
 </td>
 <td width="50%">
 
-<h3><a href="https://github.com/Beneking102/benedictum">Benedictum</a> &nbsp; <a href="https://esolangs.org/wiki/Benedictum"><img src="https://img.shields.io/badge/esolangs.org-listed-8b5cf6?style=flat-square" alt="Esolangs" /></a></h3>
+<h3><a href="https://benedictum.benedikt-pkr.info">Benedictum</a> &nbsp; <a href="https://esolangs.org/wiki/Benedictum"><img src="https://img.shields.io/badge/esolangs.org-listed-8b5cf6?style=flat-square" alt="Esolangs" /></a></h3>
 
 A Latin-themed esoteric programming language. 14 commands (`bene`, `male`, `dex`, `dic`, `ora`, `amen`, …), Turing-complete, written in C. Source code reads as flowing prose. Any text that isn't a command is silently ignored. Includes `--gloria` tape debugger, `--lex` tokenizer, and a Python interpreter.
 
