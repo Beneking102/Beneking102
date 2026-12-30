@@ -109,7 +109,7 @@ A Latin-themed esoteric programming language. 14 commands (`bene`, `male`, `dex`
 <tr>
 <td colspan="2">
 
-<h3><a href="https://bene-ui.vercel.app">bene-ui</a> &nbsp; <a href="https://www.npmjs.com/package/@bene-npm/shield-ui"><img src="https://img.shields.io/npm/v/@bene-npm/shield-ui?color=00e84a&style=flat-square" alt="NPM" /></a></h3>
+<h3><a href="https://shield-ui.benedikt-pkr.info">bene-ui</a> &nbsp; <a href="https://www.npmjs.com/package/@bene-npm/shield-ui"><img src="https://img.shields.io/npm/v/@bene-npm/shield-ui?color=00e84a&style=flat-square" alt="NPM" /></a></h3>
 
 Security-themed React component library for dashboards, scanners, and threat visualization tools.
 
