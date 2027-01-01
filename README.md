@@ -22,7 +22,7 @@ const bene = {
   location:  "Bavaria, Germany 🇩🇪",
   website:   "https://benedikt-pkr.info",
   certs:     ["eWPTX", "eCIR"],
-  building:  ["bene-guard", "Benedictum", "bene-npm-scanner", "ChromaForge", "DesignTool Hub", "bene-anti-boredom-space"],
+  building:  ["bene-guard", "Benedictum", "bene-npm-scanner", "ChromaForge", "DesignTool Hub", "Anti-Boredom Space"],
   interests: ["Web Security", "Color Theory", "Game Dev", "AI/ML", "UX/UI", "Web Performance"],
 };
 ```
@@ -173,11 +173,13 @@ The only website you'll ever need to kick off a new project. Discover, explore, 
 </td>
 <td width="50%">
 
-### [`bene-anti-boredom-space`](https://github.com/Beneking102/bene-anti-boredom-space) *(in progress)*
+### [`Anti-Boredom Space`](https://bored.benedikt-pkr.info)
 
-Three unique browser games in a Turborepo monorepo DRIFT (physics puzzle), GHOST.SH (terminal hacker investigation), and GRIDLOCK (live OSM traffic management).
+<a href="https://bored.benedikt-pkr.info"><img src="assets/scenes/i-am-bored.webp" width="100%" alt="A school desk with seven small games on it, in front a chalk drawing of someone riding a bicycle" /></a>
 
-`Turborepo` · `Canvas 2D` · `TypeScript` · `OSM API`
+Seven small browser games against boredom, each with its own style. Draw a bicycle from memory and watch somebody ride it, return bottles while the queue gets angry, or prove that you are a machine. With a live leaderboard, in English and German.
+
+`JavaScript` · `Canvas 2D` · `Cloudflare Workers`
 
 </td>
 </tr>
